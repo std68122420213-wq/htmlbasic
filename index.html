@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Form</title>
+</head>
+<body>
+
+    <h1 style="text-align: center;">แบบสอบถาม</h1>
+    <hr>
+
+    <form action="" method="post">
+        <table align="center" cellpadding="8" cellspacing="0" style="background-color: #f2f2f2; border: 1px solid #cccccc;">
+            <tr>
+                <td colspan="2"><b>ข้อมูลผู้ตอบแบบสอบถาม</b></td>
+            </tr>
+            <tr>
+                <td><b>ชื่อ-นามสกุล</b></td>
+                <td><input type="text" name="fullname" size="35"></td>
+            </tr>
+            <tr>
+                <td><b>รหัสนักศึกษา</b></td>
+                <td><input type="text" name="student_id" size="35"></td>
+            </tr>
+            <tr>
+                <td><b>เพศ</b></td>
+                <td>
+                    <input type="radio" name="gender" value="male" checked> ชาย
+                    <input type="radio" name="gender" value="female"> หญิง
+                </td>
+            </tr>
+            <tr>
+                <td><b>สังกัดคณะ</b></td>
+                <td>
+                    <select name="faculty">
+                        <option value="science">วิทยาศาสตร์</option>
+                        <option value="computer_science">วิทยาการคอมพิวเตอร์</option>
+                        <option value="education">ครุศาสตร์</option>
+                        <option value="business">บริหารธุรกิจและการจัดการ</option>
+                        <option value="humanities">มนุษยศาสตร์และสังคมศาสตร์</option>
+                        <option value="industrial_tech">เทคโนโลยีอุตสาหกรรม</option>
+                        <option value="agriculture">เกษตรศาสตร์</option>
+                        <option value="nursing">พยาบาลศาสตร์</option>
+                        <option value="public_health">สาธารณสุขศาสตร์</option>
+                        <option value="thai_medicine">แพทย์แผนไทยและทางเลือก</option>
+                        <option value="law">นิติศาสตร์</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>แม่สีที่ชื่นชอบ</b></td>
+                <td>
+                    <input type="checkbox" name="color" value="red"> สีแดง
+                    <input type="checkbox" name="color" value="green"> สีเขียว
+                    <input type="checkbox" name="color" value="blue"> สีน้ำเงิน
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>ผลไม้ที่ชื่นชอบ</b></td>
+                <td>
+                    <input type="checkbox" name="fruit" value="mango"> มะม่วง
+                    <input type="checkbox" name="fruit" value="custard_apple"> น้อยหน่า
+                    <input type="checkbox" name="fruit" value="durian"> ทุเรียน
+                    <br>
+                    <input type="checkbox" name="fruit" value="longan"> ลำใย
+                    <input type="checkbox" name="fruit" value="guava"> ฝรั่ง
+                    <input type="checkbox" name="fruit" value="watermelon"> แตงโม
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><b>อาหารที่ชื่นชอบ</b></td>
+                <td>
+                    <input type="checkbox" name="food" value="tomyum"> ต้มยำกุ้ง
+                    <input type="checkbox" name="food" value="omelet"> ไข่เจียวหมูสับ
+                    <input type="checkbox" name="food" value="tomkha"> แกงข่าไก่
+                    <br>
+                    <input type="checkbox" name="food" value="green_curry"> แกงเขียวหวานไก่
+                    <input type="checkbox" name="food" value="padthai"> ผัดไทย
+                    <input type="checkbox" name="food" value="radna"> ราดหน้าหมี่กรอบ
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="บันทึก">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
